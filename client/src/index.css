@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: system-ui, sans-serif; background: #1e1e1e; color: #ddd; }
+
+button, input { font: inherit; padding: 8px 12px; border-radius: 6px; border: 1px solid #444; background: #2d2d2d; color: #ddd; }
+button { cursor: pointer; background: #0e639c; border-color: #0e639c; color: #fff; }
+button:hover { filter: brightness(1.1); }
+.error { color: #f48771; margin: 0; }
+
+.lobby { max-width: 360px; margin: 12vh auto; display: flex; flex-direction: column; gap: 16px; }
+.lobby form { display: flex; flex-direction: column; gap: 12px; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; }
+
+.room { height: 100%; display: flex; flex-direction: column; }
+.room header { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; border-bottom: 1px solid #333; }
+.room-body { flex: 1; display: flex; min-height: 0; }
+.room-body aside { width: 200px; padding: 12px; border-right: 1px solid #333; }
+.room-body main { flex: 1; min-width: 0; }
+.user-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
