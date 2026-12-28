@@ -14,7 +14,10 @@ export default function Room({ room, users, selfId, onLeave }) {
           <UserList users={users} selfId={selfId} />
         </aside>
         <main>
-          <EditorPane />
+          <EditorPane 
+            roomId={room.roomId}
+            username={users.find((u) => u.socketId === selfId)?.username}
+          />
         </main>
       </div>
     </div>

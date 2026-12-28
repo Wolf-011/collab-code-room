@@ -1,0 +1,22 @@
+.editor-pane { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.editor-status { padding: 4px 8px; font-size: 12px; opacity: 0.7; }
+.editor-body { flex: 1; min-height: 0; }
+
+.yRemoteSelectionHead {
+  position: absolute;
+  box-sizing: border-box;
+  height: 100%;
+  border-left: 2px solid;
+}
+.yRemoteSelectionHead::after {
+  position: absolute;
+  top: -1.3em;
+  left: -2px;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 11px;
+  line-height: 1.3em;
+  color: #111;
+  white-space: nowrap;
+  pointer-events: none;
+}
